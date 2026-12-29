@@ -1,5 +1,32 @@
 # Support reply assistant
 
+## Next.js review desk
+
+The web workspace runs the same sample routing rules as the Python prototype. It includes a searchable inbox, queue filters, ticket context, editable drafts and browser-local review marks. It does not send email or change tickets. This is a rules-based assistant with no LLM.
+
+Requires Node.js 20.9 or newer.
+
+```bash
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. Use **Run triage** to recompute the sample decisions. Reviews and edits are stored in the current browser only.
+
+```bash
+npm test
+npm run build
+npm start
+```
+
+### Deploy
+
+Import this repository into Vercel as a Next.js project, using the repository root as the project directory. The default build and output settings work. No environment variables are required. A Node.js host can also run `npm ci && npm run build` followed by `npm start`.
+
+The public demo uses fictional, redacted sample data. Before using real customer emails, add authentication, access controls, a secure inbox connector, live ticket lookup, durable review storage and audit logging. Browser storage is for sample reviews only.
+
+## Python prototype
+
 An offline, rules-based prototype for Kelvin Home Appliances. It reads the supplied inbox and ticket snapshot, prepares factual drafts where possible, and routes exceptions for review. It uses Python's standard library and makes no network calls. No LLM, credentials or email integration are required.
 
 ## Run

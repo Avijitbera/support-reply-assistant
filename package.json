@@ -1,0 +1,33 @@
+{
+  "name": "support-reply-assistant",
+  "version": "1.0.0",
+  "description": "An offline, rules-based prototype for Kelvin Home Appliances. It reads the supplied inbox and ticket snapshot, prepares factual drafts where possible, and routes exceptions for review. It uses Python's standard library and makes no network calls. No LLM, credentials or email integration are required.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test tests-js/*.test.mjs",
+    "test:python": "python3 -m unittest discover -s tests -v"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Avijitbera/support-reply-assistant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Avijitbera/support-reply-assistant/issues"
+  },
+  "homepage": "https://github.com/Avijitbera/support-reply-assistant#readme",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
