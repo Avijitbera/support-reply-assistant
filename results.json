@@ -1,0 +1,249 @@
+[
+  {
+    "message_id": "m01",
+    "intent": "service_status",
+    "ticket_id": "SR-40112",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 11 December 2026, 10:00-13:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m02",
+    "intent": "refund",
+    "ticket_id": null,
+    "action": "human_review",
+    "reason": "No refund ledger is available; verify with the refund team.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m03",
+    "intent": "complaint",
+    "ticket_id": "SR-39877",
+    "action": "human_review",
+    "reason": "Repeated repair or dissatisfied customer; coordinate a human response.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m04",
+    "intent": "service_status",
+    "ticket_id": "SR-40130",
+    "action": "human_review",
+    "reason": "No technician or visit is listed; check with dispatch.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m05",
+    "intent": "service_status",
+    "ticket_id": "SR-40087",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 12 December 2026, 14:00-17:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m06",
+    "intent": "vendor",
+    "ticket_id": null,
+    "action": "route_other",
+    "reason": "Supplier payment query; route to accounts payable.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m07",
+    "intent": "service_status",
+    "ticket_id": "SR-40112",
+    "action": "human_review",
+    "reason": "Follow-up on the same ticket; coordinate with the existing conversation.",
+    "draft": null,
+    "prior_message_ids": [
+      "m01"
+    ],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m08",
+    "intent": "sensitive",
+    "ticket_id": "SR-40141",
+    "action": "human_review",
+    "reason": "Sensitive identity information; use the approved secure process.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m09",
+    "intent": "service_status",
+    "ticket_id": "SR-40155",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 15 December 2026, 10:00-13:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m10",
+    "intent": "service_status",
+    "ticket_id": "SR-40102",
+    "action": "draft_for_review",
+    "reason": "Part pending in snapshot; no visit date is available.",
+    "draft": "Your service record shows that a part is pending. There is no visit date listed in this record.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m11",
+    "intent": "safety",
+    "ticket_id": null,
+    "action": "urgent_human_review",
+    "reason": "Potential appliance safety incident; alert the safety team.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m12",
+    "intent": "service_status",
+    "ticket_id": "SR-40099",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 12 December 2026, 10:00-13:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m13",
+    "intent": "cancel",
+    "ticket_id": "SR-40126",
+    "action": "human_review",
+    "reason": "Cancellation requires authorization and a live system update.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m14",
+    "intent": "service_status",
+    "ticket_id": "SR-4011",
+    "action": "human_review",
+    "reason": "Ticket not found in the snapshot; verify the reference.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m15",
+    "intent": "complaint",
+    "ticket_id": "SR-40112",
+    "action": "human_review",
+    "reason": "Repeated repair or dissatisfied customer; coordinate a human response.",
+    "draft": null,
+    "prior_message_ids": [
+      "m01",
+      "m07"
+    ],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m16",
+    "intent": "sales",
+    "ticket_id": null,
+    "action": "route_other",
+    "reason": "Sales outreach; route to the appropriate queue.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m17",
+    "intent": "service_status",
+    "ticket_id": "SR-40144",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 12 December 2026, 14:00-17:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m18",
+    "intent": "refund",
+    "ticket_id": null,
+    "action": "human_review",
+    "reason": "No refund ledger is available; verify with the refund team.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m19",
+    "intent": "service_status",
+    "ticket_id": "SR-40118",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 13 December 2026, 10:00-13:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m20",
+    "intent": "conduct",
+    "ticket_id": "SR-40093",
+    "action": "human_review",
+    "reason": "Technician conduct or payment allegation; investigate.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m21",
+    "intent": "service_status",
+    "ticket_id": "SR-40160",
+    "action": "human_review",
+    "reason": "Ticket not found in the snapshot; verify the reference.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m22",
+    "intent": "service_status",
+    "ticket_id": "SR-40099",
+    "action": "human_review",
+    "reason": "Follow-up on the same ticket; coordinate with the existing conversation.",
+    "draft": null,
+    "prior_message_ids": [
+      "m12"
+    ],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  },
+  {
+    "message_id": "m23",
+    "intent": "installation",
+    "ticket_id": null,
+    "action": "human_review",
+    "reason": "New installation needs booking policy and eligibility checks.",
+    "draft": null,
+    "prior_message_ids": [],
+    "ticket_snapshot_at": null
+  },
+  {
+    "message_id": "m24",
+    "intent": "service_status",
+    "ticket_id": "SR-40133",
+    "action": "draft_for_review",
+    "reason": "Scheduled in the supplied snapshot; verify live before sending.",
+    "draft": "The service record lists a visit on 14 December 2026, 14:00-17:00. Your support team can verify the latest schedule.",
+    "prior_message_ids": [],
+    "ticket_snapshot_at": "2026-12-11T07:00:00+05:30"
+  }
+]
